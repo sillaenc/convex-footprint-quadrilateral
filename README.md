@@ -164,11 +164,11 @@ The tests check:
 ```bibtex
 @article{kim2026cfq,
   title   = {Convex Footprint Quadrilateral: Axis-Based Amodal Vehicle Footprint Detection in Parking Surveillance},
-  author  = {Kim, NamJu and Kang, Jae-Mo},
+  author  = {Kim, Namju and Kim, Il-Min and Kang, Jae-Mo},
   journal = {Machine Learning and Knowledge Extraction},
   publisher = {MDPI},
   year    = {2026},
-  note    = {Under review}
+  note    = {Accepted}
 }
 ```
 
